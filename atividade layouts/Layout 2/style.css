@@ -47,15 +47,25 @@
 }
 
 .img{
-    background-image: url(../assets/Rectangle\ 3\ \(1\).png);
+    background-image:url(../assets/Rectangle\ 3\ \(1\).png);
     background-position: center;
     background-size: cover;
-    margin: 56px;
-    width: 400px;
-    height: 400px;
+    margin-top: 70px;
+    margin-bottom:127px;
+    width: 550px;
+    height: 450px;
     
+    
+}
+
+.esquerda {
+    margin-right: 94px;
+
 }
 
     .container{
         display: flex;
+        justify-content: center;
+        padding-left: 120px;
+        padding-right: 120px;
     }

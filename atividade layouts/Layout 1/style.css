@@ -76,6 +76,11 @@ h2{
     font-weight: 400;
     color: #000;
 }
+.container{
+    padding-left: 120px;
+    padding-right: 120px;
+}
+
 
 
 
